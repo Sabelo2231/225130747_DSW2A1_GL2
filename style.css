@@ -1,0 +1,44 @@
+/* font for browser */ 
+body 
+{ 
+    font-family: "Comic Sans MS"; 
+    font-size: medium; /* default browser size */ 
+    margin: 0;
+    padding: 0; 
+}
+    
+/* Grid for the main container */ 
+body > div 
+{
+     display: grid; grid-template-columns: 1fr; gap: 10px;
+} 
+     
+/* Borders for all visible elements */ 
+div, span 
+{ 
+    border: 2px solid black; padding: 5px; 
+} 
+
+/* Yellow background for A and F */ 
+.id 
+{ 
+    background-color: yellow; 
+}
+
+/* Italic text for D */
+.class span.class 
+{
+     font-style: italic; 
+}
+ 
+ /* Element H styling */
+#H 
+{ 
+    width: 33.33%; /* one-third of page width */ 
+    margin: 0 auto; 
+    text-align: right; /* text aligned to the right edge */
+    border: 2px solid black; 
+
+}
+
+
